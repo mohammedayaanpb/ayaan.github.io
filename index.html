@@ -149,6 +149,22 @@
         <div class="section-bg-inner" id="projects">
             <h2>Projects</h2>
             <div class="cards">
+                <article class="card" id="cave-navigation" aria-labelledby="cave-navigation-title">
+                    <a href="https://mohammedayaanpb.github.io/holoocean-dvl-navigation/cave-navigation-full.mp4" aria-label="Watch the cave navigation flight replay">
+                        <img class="project-image" src="assets/cave-navigation/hovering-auv-at-the-bend.jpg" alt="The HoveringAUV lights up the rock wall as it turns through the simulated cave" width="960" height="540" loading="lazy" decoding="async">
+                    </a>
+                    <h3 id="cave-navigation-title">GPS-Denied Cave Navigation During DVL Outages</h3>
+                    <p class="meta">HoloOcean 2.3.0 &middot; HoveringAUV &middot; Closed-loop simulation</p>
+                    <ul>
+                        <li>Improved cave navigation during five-second Doppler velocity log (DVL) outages, as measured by <strong>six collision-free finishes in six trials</strong> versus one in six with strapdown integration, by fusing inertial, depth, and DVL readings in a 15-state error-state Kalman filter.</li>
+                        <li>Across two cave bends and three sensor-noise seeds, the median peak distance from the planned path fell from <strong>2.07 m to 0.34 m</strong>.</li>
+                    </ul>
+                    <div class="project-actions">
+                        <a class="project-link" href="https://mohammedayaanpb.github.io/holoocean-dvl-navigation/cave-navigation-full.mp4">Watch the flights (12:36) &rarr;</a>
+                        <a class="project-link" href="https://github.com/mohammedayaanpb/holoocean-dvl-navigation/blob/main/localization/BEND.md">See the trial results &rarr;</a>
+                        <a class="project-link" href="https://github.com/mohammedayaanpb/holoocean-dvl-navigation">View on GitHub &rarr;</a>
+                    </div>
+                </article>
                 <article class="card" id="pelagic-fix" aria-labelledby="pelagic-fix-title">
                     <a href="projects/pelagic-fix/" aria-label="Open the interactive Bend survey replay">
                         <img class="project-image" src="assets/pelagic-fix/bend-stereo-tracking.jpg" alt="Seafloor and kelp in a simulated underwater camera frame, with circles marking features used to estimate motion" width="400" height="300" loading="lazy" decoding="async">
